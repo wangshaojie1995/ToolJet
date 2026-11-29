@@ -3,7 +3,9 @@
   "title": "Qdrant Datasource",
   "description": "A schema defining Qdrant datasource",
   "type": "api",
-  "defaults": {},
+  "defaults": {
+    "operation": "get_collection_info"
+  },
   "properties": {
     "operation": {
       "label": "Operation",
@@ -144,7 +146,7 @@
         "height": "36px"
       },
       "withPayload": {
-        "label": "Include metadata",
+        "label": "Include payload",
         "key": "withPayload",
         "type": "codehinter",
         "description": "Whether to return payload values.",

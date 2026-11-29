@@ -13,8 +13,7 @@
     },
     "options": {
       "url": {
-        "type": "string",
-        "encrypted": false
+        "type": "string"
       },
       "apiKey": {
         "type": "string",
@@ -36,7 +35,8 @@
       "key": "apiKey",
       "type": "password",
       "description": "Enter your Qdrant API key",
-      "helpText": "An <a href='https://qdrant.tech/documentation/quickstart-cloud/#setup-a-qdrant-cloud-cluster' target='_blank' rel='noreferrer'>API key</a> to authenticate the requests."
+      "helpText": "An <a href='https://qdrant.tech/documentation/quickstart-cloud/#setup-a-qdrant-cloud-cluster' target='_blank' rel='noreferrer'>API key</a> to authenticate the requests.",
+      "encrypted": true
     }
   },
   "required": [
